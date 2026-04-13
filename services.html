@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Услуги — EFFECT AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+
+    <!-- AI / продукты -->
+    <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="11" width="18" height="11" rx="2"/>
+      <path d="M9 11V9a3 3 0 0 1 6 0v2"/>
+      <circle cx="9" cy="17" r="1" fill="currentColor" stroke="none"/>
+      <circle cx="15" cy="17" r="1" fill="currentColor" stroke="none"/>
+      <line x1="12" y1="3" x2="12" y2="5"/>
+      <circle cx="12" cy="2.5" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+
+    <symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+    </symbol>
+
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="20" x2="18" y2="10"/>
+      <line x1="12" y1="20" x2="12" y2="4"/>
+      <line x1="6" y1="20" x2="6" y2="14"/>
+      <line x1="2" y1="20" x2="22" y2="20"/>
+    </symbol>
+
+    <symbol id="i-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="3"/>
+      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+    </symbol>
+
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/>
+      <circle cx="12" cy="12" r="6"/>
+      <circle cx="12" cy="12" r="2"/>
+    </symbol>
+
+    <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+      <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+      <line x1="12" y1="22.08" x2="12" y2="12"/>
+    </symbol>
+
+    <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </symbol>
+
+    <symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="3" width="20" height="14" rx="2"/>
+      <line x1="8" y1="21" x2="16" y2="21"/>
+      <line x1="12" y1="17" x2="12" y2="21"/>
+    </symbol>
+
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+    </symbol>
+
+    <!-- действия / UX -->
+    <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+    </symbol>
+
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+      <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+    </symbol>
+
+    <symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 17a4 4 0 0 1-4-4V7l3-3h6l3 3v6a4 4 0 0 1-4 4h-4z"/>
+      <path d="M11 17l-4 4"/>
+      <path d="M13 17l4 4"/>
+      <line x1="8" y1="7" x2="16" y2="7"/>
+    </symbol>
+
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"/>
+    </symbol>
+
+    <symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+      <polyline points="22 4 12 14.01 9 11.01"/>
+    </symbol>
+
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"/>
+      <line x1="6" y1="6" x2="18" y2="18"/>
+    </symbol>
+
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/>
+      <polyline points="12 6 12 12 16 14"/>
+    </symbol>
+
+    <symbol id="i-trending-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+      <polyline points="17 6 23 6 23 12"/>
+    </symbol>
+
+    <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+    </symbol>
+
+    <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </symbol>
+
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="22" y1="2" x2="11" y2="13"/>
+      <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+    </symbol>
+
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.79-1.79a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </symbol>
+
+    <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3l1.68 5.17L19 9l-5.17 1.68L12 16l-1.68-5.17L5 9l5.17-1.68L12 3z"/>
+      <path d="M19 13l.84 2.58L22 16l-2.16.84L19 19l-.84-2.16L16 16l2.16-.84L19 13z"/>
+      <path d="M5 3l.84 2.58L8 6l-2.16.84L5 9l-.84-2.16L2 6l2.16-.84L5 3z"/>
+    </symbol>
+
+    <!-- ниши -->
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="2" width="16" height="20" rx="1"/>
+      <line x1="9" y1="7" x2="9" y2="7.01"/>
+      <line x1="15" y1="7" x2="15" y2="7.01"/>
+      <line x1="9" y1="12" x2="9" y2="12.01"/>
+      <line x1="15" y1="12" x2="15" y2="12.01"/>
+      <rect x="9" y="17" width="6" height="5"/>
+    </symbol>
+
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+      <polyline points="9 22 9 12 15 12 15 22"/>
+    </symbol>
+
+    <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="3" x2="12" y2="21"/>
+      <path d="M17 21H7"/>
+      <path d="M3 6l4 8c0 2.21-1.79 4-4 4s-4-1.79-4-4l4-8z" transform="translate(3,-3)"/>
+      <path d="M3 6l4 8c0 2.21-1.79 4-4 4s-4-1.79-4-4l4-8z" transform="translate(13,-3)"/>
+    </symbol>
+
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <path d="M16 10a4 4 0 0 1-8 0"/>
+    </symbol>
+
+    <symbol id="i-graduation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+      <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+    </symbol>
+
+    <symbol id="i-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="2" x2="3" y2="22"/>
+      <path d="M7 2v4a2 2 0 0 1-4 0V2"/>
+      <path d="M7 13h-4M21 15V2s-5 0-5 7v6h5z"/>
+    </symbol>
+
+    <symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 12l-8.5 8.5c-.83.83-2.17.83-3 0a2.12 2.12 0 0 1 0-3L12 9"/>
+      <path d="M17.64 15 22 10.64"/>
+      <path d="M20.35 6.35 17.64 9.07l-2.71-2.71 2.71-2.72 2.71 2.71z"/>
+    </symbol>
+
+    <!-- структура кейса -->
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/>
+      <line x1="12" y1="8" x2="12" y2="12"/>
+      <line x1="12" y1="16" x2="12.01" y2="16"/>
+    </symbol>
+
+    <symbol id="i-lightbulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="9" y1="18" x2="15" y2="18"/>
+      <line x1="10" y1="22" x2="14" y2="22"/>
+      <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/>
+    </symbol>
+
+    <symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v7c0 1.25.75 2 2 2h1c1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+      <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v7c0 1.25.75 2 2 2h1c1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+    </symbol>
+
+    <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+      <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+    </symbol>
+
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+      <circle cx="12" cy="12" r="3"/>
+    </symbol>
+
+  </defs>
+</svg>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-mark">E</div>
+    <span class="nav-logo-name">EFFECT AI</span>
+  </a>
+  <div class="nav-links">
+    <a href="services.html" class="nav-link active">Услуги</a>
+    <a href="cases.html" class="nav-link">Кейсы</a>
+    <a href="about.html" class="nav-link">О нас</a>
+    <a href="contact.html" class="nav-link">Контакт</a>
+    <a href="contact.html" class="nav-cta" style="display:none" id="nav-cta-mobile">Начать проект →</a>
+  </div>
+  <a href="contact.html" class="nav-cta" id="nav-cta-desktop">Начать проект →</a>
+  <button class="nav-hamburger" onclick="toggleNav()" aria-label="Открыть меню" id="nav-btn">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="3" y1="6" x2="21" y2="6" id="menu-l1"/>
+      <line x1="3" y1="12" x2="21" y2="12" id="menu-l2"/>
+      <line x1="3" y1="18" x2="21" y2="18" id="menu-l3"/>
+    </svg>
+  </button>
+</nav>
+
+<div class="hero" style="padding:0;overflow:hidden;min-height:340px;display:flex;align-items:stretch">
+  <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18"/>
+  <div class="blob" style="width:300px;height:300px;background:rgba(99,102,241,.15);top:-80px;right:10%;animation-duration:8s"></div>
+  <div class="dot-grid" style="position:absolute;inset:0;opacity:.35;pointer-events:none"></div>
+  <div style="position:relative;z-index:1;padding:56px 60px;display:flex;align-items:center;gap:60px;width:100%">
+    <div style="flex:1">
+      <div class="hero-tag">Услуги</div>
+      <h1 class="hero-title">IT + ИИ<br><span class="grad">под задачу</span></h1>
+      <p class="hero-sub">Разрабатываем и автоматизируем. Берём одну задачу или строим систему с нуля.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;flex-shrink:0" class="hero-cards" style="position:static">
+      <div class="hero-card" style="animation:float 4s ease-in-out infinite">
+        <div class="hero-card-label">Услуг в портфеле</div>
+        <div style="font-size:32px;font-weight:900;color:#fff">9</div>
+        <div style="font-size:11px;color:rgba(255,255,255,.35)">под любую задачу</div>
+      </div>
+      <div class="hero-card" style="animation:float2 5s ease-in-out infinite .6s">
+        <div class="hero-card-label">Минимальный старт</div>
+        <div style="font-size:24px;font-weight:900;color:#fff">30 000 ₽</div>
+        <div style="font-size:11px;color:rgba(255,255,255,.35)">коробочное решение</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- ФИЛЬТР -->
+  <div class="pills" id="filter">
+    <button class="pill selected" onclick="filter('all',this)">Все</button>
+    <button class="pill" onclick="filter('dev',this)"><svg class="icon icon-sm"><use href="#i-monitor"/></svg> IT-разработка</button>
+    <button class="pill" onclick="filter('agents',this)"><svg class="icon icon-sm"><use href="#i-bot"/></svg> ИИ-агенты</button>
+    <button class="pill" onclick="filter('automation',this)"><svg class="icon icon-sm"><use href="#i-cog"/></svg> Автоматизация</button>
+    <button class="pill" onclick="filter('content',this)"><svg class="icon icon-sm"><use href="#i-megaphone"/></svg> Контент</button>
+    <button class="pill" onclick="filter('boxes',this)"><svg class="icon icon-sm"><use href="#i-package"/></svg> Коробки</button>
+  </div>
+
+  <!-- СЕТКА УСЛУГ -->
+  <div class="g3" id="services-grid" style="margin-bottom:32px">
+
+    <!-- ИИ-агент продаж -->
+    <div class="service-card" data-cat="agents">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-bot"/></svg></div>
+        <span class="tag tag-purple">ИИ-агенты</span>
+      </div>
+      <div class="service-name">ИИ-агент продаж</div>
+      <div class="service-desc">Принимает заявки 24/7, квалифицирует лидов по вашим критериям, передаёт в CRM, уведомляет менеджера. Telegram, WhatsApp, сайт одновременно.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>Ответ клиенту за 5 сек в любое время</li>
+          <li>Квалификация лидов без менеджера</li>
+          <li>Интеграция с amoCRM / Битрикс24</li>
+          <li>Аналитика обращений</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 80 000 ₽</span>
+        <span class="service-time">5-7 дней</span>
+      </div>
+    </div>
+
+    <!-- Контент-фабрика -->
+    <div class="service-card" data-cat="content">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-megaphone"/></svg></div>
+        <span class="tag tag-blue">Контент</span>
+      </div>
+      <div class="service-name">Контент-фабрика</div>
+      <div class="service-desc">AI-система генерирует, редактирует и публикует контент для соцсетей, блога и рассылок. Один раз настроили — работает сама.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>30+ постов в месяц автоматически</li>
+          <li>Публикация во все каналы</li>
+          <li>SEO-оптимизированные статьи</li>
+          <li>Контент-план на квартал</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 50 000 ₽</span>
+        <span class="service-time">5 дней</span>
+      </div>
+    </div>
+
+    <!-- Маркетинговая стратегия -->
+    <div class="service-card" data-cat="marketing">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-chart"/></svg></div>
+        <span class="tag tag-green">Маркетинг</span>
+      </div>
+      <div class="service-name">Маркетинговая стратегия</div>
+      <div class="service-desc">Анализ рынка, конкурентов и ЦА с помощью AI. Конкретный план с каналами, бюджетами и прогнозом ROI.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>Анализ 50+ конкурентов за 2 дня</li>
+          <li>Портреты ЦА с болями и триггерами</li>
+          <li>Каналы с прогнозом стоимости лида</li>
+          <li>6-месячный план с KPI</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 60 000 ₽</span>
+        <span class="service-time">2 недели</span>
+      </div>
+    </div>
+
+    <!-- ИИ-поддержка клиентов -->
+    <div class="service-card" data-cat="agents">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-message"/></svg></div>
+        <span class="tag tag-purple">ИИ-агенты</span>
+      </div>
+      <div class="service-name">ИИ-поддержка клиентов</div>
+      <div class="service-desc">Чат-бот на базе AI закрывает 80% типовых вопросов. Менеджер занимается только сложными случаями. Экономия 15+ часов в неделю.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>База знаний из ваших материалов</li>
+          <li>Автоответы на 200+ типовых вопросов</li>
+          <li>Передача сложных случаев людям</li>
+          <li>Статистика обращений</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 70 000 ₽</span>
+        <span class="service-time">3-5 дней</span>
+      </div>
+    </div>
+
+    <!-- Автоматизация процессов -->
+    <div class="service-card" data-cat="automation">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-cog"/></svg></div>
+        <span class="tag tag-yellow">Автоматизация</span>
+      </div>
+      <div class="service-name">Автоматизация процессов</div>
+      <div class="service-desc">Убираем ручную рутину: обработка заказов, генерация документов, отчёты, уведомления. Ваша команда делает только то, что требует головы.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>Аудит: где теряете часы каждый день</li>
+          <li>Интеграция систем через n8n / Make</li>
+          <li>Авто-документы и отчёты</li>
+          <li>Экономия 20+ часов/мес на человека</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 70 000 ₽</span>
+        <span class="service-time">10 дней</span>
+      </div>
+    </div>
+
+    <!-- ИИ для HR -->
+    <div class="service-card" data-cat="automation">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-target"/></svg></div>
+        <span class="tag tag-yellow">Автоматизация</span>
+      </div>
+      <div class="service-name">ИИ для HR</div>
+      <div class="service-desc">Автоматический скрининг резюме, первичные интервью, напоминания кандидатам. Закрываете вакансии в 2× быстрее без дополнительного HR.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>Скрининг 200+ резюме за 15 мин</li>
+          <li>Первичное интервью-бот</li>
+          <li>База кандидатов с оценками</li>
+          <li>Уведомления по всей воронке</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 60 000 ₽</span>
+        <span class="service-time">5 дней</span>
+      </div>
+    </div>
+
+    <!-- IT-разработка -->
+    <div class="service-card" data-cat="dev">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-monitor"/></svg></div>
+        <span class="tag tag-indigo">Разработка</span>
+      </div>
+      <div class="service-name">IT-разработка</div>
+      <div class="service-desc">Telegram-боты, лендинги, CRM-порталы, API-интеграции между системами. ИИ встраиваем с первого дня — не прикручиваем потом.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что делаем</div>
+        <ul>
+          <li>Telegram и WhatsApp боты</li>
+          <li>Лендинги и корпоративные сайты</li>
+          <li>CRM-порталы и личные кабинеты</li>
+          <li>Интеграции: amoCRM, Bitrix, 1C, API</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 80 000 ₽</span>
+        <span class="service-time">от 2 недель</span>
+      </div>
+    </div>
+
+    <!-- Мониторинг репутации -->
+    <div class="service-card" data-cat="marketing">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon"><svg class="icon icon-xl"><use href="#i-star"/></svg></div>
+        <span class="tag tag-green">Маркетинг</span>
+      </div>
+      <div class="service-name">Мониторинг репутации</div>
+      <div class="service-desc">AI отслеживает все упоминания бренда на площадках, отвечает на типовые отзывы и алертит на негатив. Один плохой отзыв = −22% клиентов.</div>
+      <div class="service-gets">
+        <div class="service-gets-title">Что получаете</div>
+        <ul>
+          <li>Мониторинг 15+ площадок</li>
+          <li>Алерты на негатив в реальном времени</li>
+          <li>Шаблоны ответов на отзывы</li>
+          <li>Еженедельный отчёт</li>
+        </ul>
+      </div>
+      <div class="service-meta">
+        <span class="service-price">от 30 000 ₽</span>
+        <span class="service-time">3 дня</span>
+      </div>
+    </div>
+
+    <!-- Коробочные решения -->
+    <div class="service-card" style="background:linear-gradient(135deg,#f5f3ff,#eff6ff);border-color:rgba(99,102,241,.2)" data-cat="boxes">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div class="service-icon" style="background:#fff"><svg class="icon icon-xl"><use href="#i-package"/></svg></div>
+        <span class="tag tag-purple">Коробки</span>
+      </div>
+      <div class="service-name">Коробочные решения</div>
+      <div class="service-desc">Готовые AI-пакеты под конкретную нишу. Стоматология, агентство недвижимости, интернет-магазин — запускаем за 3 дня без кастомизации.</div>
+      <div style="background:rgba(99,102,241,.06);border-radius:10px;padding:14px;margin:4px 0;border:1px solid rgba(99,102,241,.1)">
+        <div style="font-size:11px;font-weight:700;color:#7c3aed;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px">Ниши</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          <span class="tag tag-purple"><svg class="icon icon-sm"><use href="#i-building"/></svg> Клиники</span>
+          <span class="tag tag-blue"><svg class="icon icon-sm"><use href="#i-home"/></svg> Недвижимость</span>
+          <span class="tag tag-green"><svg class="icon icon-sm"><use href="#i-bag"/></svg> E-com</span>
+          <span class="tag tag-yellow"><svg class="icon icon-sm"><use href="#i-scale"/></svg> Юристы</span>
+        </div>
+      </div>
+      <div class="service-meta" style="border-top-color:rgba(99,102,241,.15)">
+        <span class="service-price">от 30 000 ₽</span>
+        <span class="service-time">3 дня</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ПРОЦЕСС -->
+  <div class="section">
+    <div class="section-label">Как это выглядит</div>
+    <div class="section-title" style="margin-bottom:20px">Процесс работы</div>
+    <div class="card" style="padding:8px 0">
+      <div style="display:flex;flex-direction:column">
+        <div style="display:flex;gap:20px;padding:20px 28px;border-bottom:1px solid var(--border);align-items:flex-start">
+          <div style="width:36px;height:36px;background:linear-gradient(135deg,var(--from),var(--to));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;color:#fff;flex-shrink:0">1</div>
+          <div><div style="font-weight:700;font-size:15px;margin-bottom:5px;color:var(--dark)">Бесплатный аудит — 30 мин</div><div style="font-size:13px;color:var(--muted);line-height:1.6">Разбираем бизнес: где теряете деньги, что автоматизировать в первую очередь, какой ROI ожидать</div></div>
+        </div>
+        <div style="display:flex;gap:20px;padding:20px 28px;border-bottom:1px solid var(--border);align-items:flex-start">
+          <div style="width:36px;height:36px;background:linear-gradient(135deg,var(--from),var(--to));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;color:#fff;flex-shrink:0">2</div>
+          <div><div style="font-weight:700;font-size:15px;margin-bottom:5px;color:var(--dark)">Дорожная карта — 1-2 дня</div><div style="font-size:13px;color:var(--muted);line-height:1.6">Конкретный план: что делаем, сколько стоит, когда окупится. Подписываем договор — начинаем работу</div></div>
+        </div>
+        <div style="display:flex;gap:20px;padding:20px 28px;border-bottom:1px solid var(--border);align-items:flex-start">
+          <div style="width:36px;height:36px;background:linear-gradient(135deg,var(--from),var(--to));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;color:#fff;flex-shrink:0">3</div>
+          <div><div style="font-weight:700;font-size:15px;margin-bottom:5px;color:var(--dark)">Разработка — 3-7 дней</div><div style="font-size:13px;color:var(--muted);line-height:1.6">Создаём и настраиваем систему. Ежедневные апдейты. Вы видите прогресс каждый день</div></div>
+        </div>
+        <div style="display:flex;gap:20px;padding:20px 28px;border-bottom:1px solid var(--border);align-items:flex-start">
+          <div style="width:36px;height:36px;background:linear-gradient(135deg,var(--from),var(--to));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;color:#fff;flex-shrink:0">4</div>
+          <div><div style="font-weight:700;font-size:15px;margin-bottom:5px;color:var(--dark)">Запуск и тестирование</div><div style="font-size:13px;color:var(--muted);line-height:1.6">Запускаем на реальных данных. Правим пока не идеально. Обучаем вашу команду работе с системой</div></div>
+        </div>
+        <div style="display:flex;gap:20px;padding:20px 28px;align-items:flex-start">
+          <div style="width:36px;height:36px;background:linear-gradient(135deg,var(--from),var(--to));border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;color:#fff;flex-shrink:0">5</div>
+          <div><div style="font-weight:700;font-size:15px;margin-bottom:5px;color:var(--dark)">Поддержка и рост</div><div style="font-size:13px;color:var(--muted);line-height:1.6">Остаёмся на связи. Обновляем систему, добавляем функции по мере роста бизнеса</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-strip">
+    <div class="cta-strip-title">Не знаете с чего начать?</div>
+    <div class="cta-strip-sub">Начните с бесплатного аудита — за 30 минут определим приоритет.</div>
+    <a href="contact.html" class="btn-primary" style="font-size:15px;padding:15px 34px">Записаться →</a>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name">EFFECT AI</div>
+      <div class="footer-tagline">IT-разработка, ИИ-автоматизация и бизнес-боты под ключ.</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Навигация</div>
+      <a href="index.html" class="footer-link">Главная</a>
+      <a href="cases.html" class="footer-link">Кейсы</a>
+      <a href="about.html" class="footer-link">О нас</a>
+      <a href="contact.html" class="footer-link">Контакт</a>
+    </div>
+    <div>
+      <div class="footer-col-title">Связаться</div>
+      <a href="contact.html" class="footer-link">Бесплатный аудит</a>
+      <a href="#" class="footer-link">Telegram</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 EFFECT AI</span>
+    <a href="#" class="footer-tg">Написать в Telegram</a>
+  </div>
+</footer>
+
+<script>
+function filter(cat, el) {
+  document.querySelectorAll('#filter .pill').forEach(p => p.classList.remove('selected'));
+  el.classList.add('selected');
+  document.querySelectorAll('[data-cat]').forEach(card => {
+    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+  });
+}
+</script>
+
+<script>
+function toggleNav(){
+  var links = document.querySelector('.nav-links');
+  var nav = document.querySelector('nav');
+  var open = links.classList.toggle('open');
+  nav.classList.toggle('nav-open', open);
+  document.getElementById('menu-l2').style.opacity = open ? '0' : '1';
+  document.getElementById('menu-l1').style.transform = open ? 'rotate(45deg) translate(4px,4px)' : '';
+  document.getElementById('menu-l3').style.transform = open ? 'rotate(-45deg) translate(4px,-4px)' : '';
+  document.body.style.overflow = open ? 'hidden' : '';
+  var mob = document.getElementById('nav-cta-mobile');
+  if(mob) mob.style.display = open ? 'flex' : 'none';
+}
+document.addEventListener('click', function(e){
+  if(!e.target.closest('nav')){
+    var links = document.querySelector('.nav-links');
+    if(links.classList.contains('open')){
+      links.classList.remove('open');
+      document.querySelector('nav').classList.remove('nav-open');
+      document.getElementById('menu-l2').style.opacity = '1';
+      document.getElementById('menu-l1').style.transform = '';
+      document.getElementById('menu-l3').style.transform = '';
+      document.body.style.overflow = '';
+      var mob = document.getElementById('nav-cta-mobile');
+      if(mob) mob.style.display = 'none';
+    }
+  }
+});
+</script>
+</body>
+</html>
